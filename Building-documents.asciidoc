@@ -5,7 +5,7 @@ For installation information, refer to the https://docs.asciidoctor.org/asciidoc
 
 ## Building an entire guide
 
-. Navigate to the `downstream/title/<guide-name>` directory for the guide that you want to build. It contains a file called `<filename>.asciidoc`.
+. Navigate to the `downstream/titles/<guide-name>` directory for the guide that you want to build. It contains a file called `<filename>.asciidoc`.
 . Use the following command to build the guide:
 +
   $ asciidoctor <filename>.asciidoc
