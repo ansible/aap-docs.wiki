@@ -1,7 +1,7 @@
 # Building documents
 
 Use the `asciidoctor` application to build the docs.
-For installation information, refer to the link:https://docs.asciidoctor.org/asciidoctor/latest/install/[Install and update] page in the Asciidoctor documentation.
+For installation information, refer to the https://docs.asciidoctor.org/asciidoctor/latest/install/[Install and update] page in the Asciidoctor documentation.
 
 ## Building an entire guide
 
