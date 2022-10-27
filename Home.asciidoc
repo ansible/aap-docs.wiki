@@ -1,5 +1,3 @@
-= aap-docs wiki
-
 Welcome to the aap-docs wiki!
 
 ## Contributing
