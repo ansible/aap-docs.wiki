@@ -5,12 +5,12 @@ For installation information, refer to the https://docs.asciidoctor.org/asciidoc
 
 ## Building an entire guide
 
-. Navigate to the `downstream/title/<guide-name>` directory for the guide that you want to build. It contains a file called `master.adoc`.
+. Navigate to the `downstream/title/<guide-name>` directory for the guide that you want to build. It contains a file called `<filename>.asciidoc`.
 . Use the following command to build the guide:
 +
-  $ asciidoctor master.adoc
+  $ asciidoctor <filename>.asciidoc
 
-This generates a `master.html` file that you can now view in a browser.
+This generates a `<filename>.html` file that you can now view in a browser.
 
 ## Building a chapter or a single module
 
