@@ -1,6 +1,42 @@
+
+= Red Hat Ansible Automation Platform Documentation wiki
+
 Welcome to the aap-docs wiki!
 
 ## Contributing
 
-We welcome contributions to the Red Hat Ansible Automation Platform documentation. You can either link:https://github.com/ansible/aap-docs/issues[open an issue] in this repository for discussion, or submit an update. You can also raise a Jira ticket for the AAP project, selecting the docs component. 
+
+## Contributing
+
+We welcome contributions to the Red Hat Ansible Automation Platform documentation. You can either link:https://github.com/ansible/aap-docs/issues[open an issue] in this repository for discussion, or submit an update. You can also raise a Jira ticket for the AAP project, selecting the product docs component.
+
+See https://github.com/ansible/aap-docs/wiki/Contributing-to-this-repository[Contributing to this repository] for guidelines.
+
+## Useful links
+
+* https://issues.redhat.com/secure/Dashboard.jspa?selectPageId=12341868[JIRA - AAP Docs board]
+* https://access.redhat.com/documentation/en-us/red_hat_ansible_automation_platform/2.1[Product Documentation for Red Hat Ansible Automation Platform 2.1]
+* https://docs.google.com/document/d/19c5OL40YUO2BCoA1uA5XTew5BbP8B3K9c4cFtiQcACE/edit#[Product Documentation for Red Hat Ansible Automation Platform 2.0-EA]
+* https://access.redhat.com/documentation/en-us/red_hat_ansible_automation_platform/1.2/[Product Documentation for Red Hat Ansible Automation Platform 1.2]
+
+* https://ccs-internal-documentation.pages.redhat.com/peer-review/book/red_hat_peer_review_guide_for_technical_documentation[Red Hat peer review guide for technical documentation]
+* https://pantheon.cee.redhat.com/#/titles/red_hat_ansible_automation_platform[Pantheon]
+* https://gitlab.cee.redhat.com/red-hat-cloud-services-software-documentation/aap-docs[Gitlab repo for Red Hat Ansible Automation Platform documentation]
+
+* https://docs.ansible.com/ansible/latest/index.html[Ansible community documentation] on https://docs.ansible.com/ansible_community.html[docs.ansible.com]
+* https://github.com/ansible/ansible[Ansible community documentation repository] on GitHub
+* https://docs.ansible.com/automation.html[Controller documentation splash page] on docs.ansible.com
+* https://github.com/ansible/product-docs[Controller documentation repository] on GitHub
+
+* https://github.com/ansible/aap-docs/wiki/Spinning-up-Controller-instances[Spinning up controller instances]
+
+
+## Contacts
+
+For questions or comments about Red Hat Ansible Automation Platform Documentation documentation, please contact ccs-ansible-docs@redhat.com
+
+
+## License
+
+This work is licensed under a link:http://creativecommons.org/licenses/by-sa/4.0/[Creative Commons Attribution-ShareAlike 4.0 International License].
 

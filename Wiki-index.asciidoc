@@ -1,0 +1,31 @@
+* Wiki landing page: https://github.com/ansible/aap-docs/wiki[Red Hat Ansible Automation Platform Documentation wiki]
+* https://github.com/ansible/aap-docs/wiki/Aliases-and-shortcuts[Aliases and shortcuts]
+* https://github.com/ansible/aap-docs/wiki/Building-documents[Building documents]
+* https://github.com/ansible/aap-docs/wiki/Contributing-to-this-repository[Contributing to this repository]
+* https://github.com/ansible/aap-docs/wiki/Create-and-edit-content[Create and edit content]
+* https://github.com/ansible/aap-docs/wiki/Adding-a-docs-build-preview-to-Fileshare[Adding a docs build preview to Fileshare]
+* https://github.com/ansible/aap-docs/wiki/Creating-a-pull-request[Creating a pull request]
+* https://github.com/ansible/aap-docs/wiki/Documentation-style[Documentation style]
+* https://github.com/ansible/aap-docs/wiki/Fetching-a-pull-request-to-your-local-repo[Fetching a pull request to your local repo]
+* https://github.com/ansible/aap-docs/wiki/git-rebase[git rebase]
+* https://github.com/ansible/aap-docs/wiki/Creating-a-new-guide[Creating a new guide]
+* https://github.com/ansible/aap-docs/wiki/Keeping-your-repository-up-to-date[Keeping your repository up to date]
+* https://github.com/ansible/aap-docs/wiki/List-remote-branches[List remote branches]
+* https://github.com/ansible/aap-docs/wiki/Repository-directory-structure[Repository directory structure]
+* https://github.com/ansible/aap-docs/wiki/Review-pull-requests[Review pull requests]
+* https://github.com/ansible/aap-docs/wiki/Setting-up-your-repository[Setting up your repository]
+* https://github.com/ansible/aap-docs/wiki/Squash-multiple-commits-into-one-new-commit[Squash multiple commits into one new commit]
+* https://github.com/ansible/aap-docs/wiki/Updating-the-repository[Updating the repository]
+
+* https://github.com/ansible/aap-docs/wiki/Backporting-commits-to-a-release-branch[Backporting commits to a release branch]
+
+* https://github.com/ansible/aap-docs/wiki/Syncing-a-Gitlab-release-branch-with-GitHub[Syncing a Gitlab release branch with GitHub]
+* https://github.com/ansible/aap-docs/wiki/Accessing-Controller-and-Private-Automation-Hub-instances[Accessing Controller and Private Automation Hub instances]
+
+* https://github.com/ansible/aap-docs/wiki/Undoing-git-missteps[Undoing git missteps]
+* https://github.com/ansible/aap-docs/wiki/Undo-uncommitted-changes-in-the-wrong-branch[Undo uncommitted changes in the wrong branch]
+
+* https://github.com/ansible/aap-docs/wiki/AAP-Docs-Peer-Review-Guide[AAP Docs Peer-Review Guide]
+
+* https://github.com/ansible/aap-docs/wiki/Git-glossary[Git glossary]
+* https://github.com/ansible/aap-docs/wiki/Wiki-index[Wiki pages index](this page)

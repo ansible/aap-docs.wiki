@@ -1,0 +1,36 @@
+=== About this repository
+* https://github.com/ansible/aap-docs/wiki/Repository-directory-structure[Repository directory structure]
+* https://github.com/ansible/aap-docs/wiki/Creating-a-new-guide[Creating a new guide]
+* Repository branch structure
+
+=== https://github.com/ansible/aap-docs/wiki/Contributing-to-this-repository[Contributing to this repository]
+* https://github.com/ansible/aap-docs/wiki/Setting-up-your-repository[Before you begin: Setting up your repository]
+* https://github.com/ansible/aap-docs/wiki/Documentation-style[Documentation style]
+* https://github.com/ansible/aap-docs/wiki/AAP-Docs-Peer-Review-Checklist[AAP Docs Peer-Review Checklist]
+
+=== Workflow
+* https://github.com/ansible/aap-docs/wiki/Building-documents[Building documents]
+* https://github.com/ansible/aap-docs/wiki/Keeping-your-repository-up-to-date[Keeping your local repository up to date]
+* https://github.com/ansible/aap-docs/wiki/Updating-the-repository[Updating the repository]
+* https://github.com/ansible/aap-docs/wiki/Squash-multiple-commits-into-one-new-commit[Squashing commits]
+* https://github.com/ansible/aap-docs/wiki/Creating-a-pull-request[Creating a pull request]
+* https://github.com/ansible/aap-docs/wiki/Backporting-commits-to-a-release-branch[Backporting commits to a release branch]
+* https://github.com/ansible/aap-docs/wiki/Building-documents[Building documents]
+* https://github.com/ansible/aap-docs/wiki/Adding-a-docs-build-preview-to-Fileshare[Adding a docs build preview to Fileshare]
+* Forking workflow
+* https://github.com/ansible/aap-docs/wiki/Review-pull-requests[Reviewing pull requests]
+* https://github.com/ansible/aap-docs/wiki/Fetching-a-pull-request-to-your-local-repo[Fetching a pull request to your local repo]
+* https://github.com/ansible/aap-docs/wiki/Syncing-a-Gitlab-release-branch-with-GitHub[Syncing a Gitlab release branch with Github]
+
+* https://github.com/ansible/aap-docs/wiki/Accessing-Controller-and-Private-Automation-Hub-instances[Accessing Controller and Private Automation Hub instances]
+
+=== Git resources
+* https://github.com/ansible/aap-docs/wiki/Aliases-and-shortcuts[Aliases and shortcuts]
+* https://github.com/ansible/aap-docs/wiki/git-rebase[git rebase]
+* git cherry-pick
+* List open pull requests
+* https://github.com/ansible/aap-docs/wiki/List-remote-branches[List remote branches]
+* https://github.com/ansible/aap-docs/wiki/Undoing-git-missteps[Undoing git missteps]
+
+==== https://github.com/ansible/aap-docs/wiki/Wiki-index[Wiki pages index]
+==== https://github.com/ansible/aap-docs/wiki/Git-glossary[Git glossary]
