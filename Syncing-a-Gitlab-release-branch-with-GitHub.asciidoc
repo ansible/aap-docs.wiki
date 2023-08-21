@@ -97,8 +97,8 @@ The following example syncs the 2.1 release branch:
 To check whether you have set up a Gitlab remote, run the `git remote -v` command from your local GitHub repo to list your remotes. The following example shows the part of the output that you see if you have configured the `gitlab` remote.
 +
   $ git remote -v
-  gitlab git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/aap-docs.git (fetch)
-  gitlab git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/aap-docs.git (push)
+  gitlab git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation.git (fetch)
+  gitlab git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation.git (push)
 +
 Step 6 of https://github.com/ansible/aap-docs/wiki/Setting-up-your-repository#setting-up-your-copy-of-the-repository[Setting up your copy of the repository] describes how to set up a git remote that points to the Gitlab repo.
 * You are connected to the Red Hat VPN. This is a requirement for accessing the Gitlab repo.
@@ -147,7 +147,7 @@ cd ~/Documents/sandbox
 
 # Changed the git clone command to clone only the branch that you want to port over to gitlab
 # As you're cloning the Gitlab repo, the origin remote refers to the Gitlab repo.
-    git clone -b $1 --single-branch git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/aap-docs.git
+    git clone -b $1 --single-branch git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation.git
 
     cd aap-docs
 
