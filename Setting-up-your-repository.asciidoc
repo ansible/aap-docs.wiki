@@ -19,7 +19,7 @@ If you also want to interact with the AAP Gitlab repository, these extra prerequ
 +
 From the main page of the link:https://github.com/ansible/aap-docs[GitHub repository], click **Fork** in the upper right corner.
 
-. Open a terminal on your machine and navigate to the directory where you want to store your local copy of the repository. 
+. Open a terminal on your machine and navigate to the directory where you want to store your local copy of the repository. Make sure that the directory you have chosen is separate from any other git repo. Cloning a git repo within another repo is messy.
 
 . Clone the forked repository locally. 
 
