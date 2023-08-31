@@ -71,6 +71,7 @@ This example adds the `_ariordan-redhat_` fork as a remote called `_ariordan_` i
   git remote add ed git@github.com:EMcWhinn/aap-docs.git
   git remote add lizzi git@github.com:emurtoug/aap-docs.git
   git remote add hala git@github.com:hherbly/aap-docs.git
+  git remote add michelle git@github.com:michellemacrh/aap-docs.git
 
 
 ### Checkout a branch from a remote repository
