@@ -5,23 +5,26 @@ This checklist helps you remember the files, directories, and symbolic links you
 Create directories in the repo:
 
 - [ ] Create a directory for the main book:  `/titles/aap-on-azure`
+
+If your new guide won't use an existing assemblies or modules directory, create new directories:
+
 - [ ] Create a directory for the assemblies: `/assemblies/aap-on-azure`
-- [ ] Create a directory for the modules: `/modules-aap-on-azure`
+- [ ] Create a directory for the modules: `/modules/aap-on-azure`
 
 Create symlinks so that it's easy to include modules and assemblies in a book. Use tab autocompletion to get the right path for your symlinks.
 
-- [ ] In `/titles/aap-on-azure`, create a symlink to the `assembly` directory (`/assemblies/aap-on-azure`)
+- [ ] In `/titles/aap-on-azure`, create a symlink to the `assembly` directory (`/assemblies/aap-on-azure`) or `/assemblies/platform`
 - [ ] in `/titles/aap-on-azure`, create a symlink to the `attributes` directory (`/attributes`)
 - [ ] in `/titles/aap-on-azure`, create a symlink to the `images` directory (`~/<path_to_your_repo>/downstream/images`)
 - [ ] in `/titles/aap-on-azure`, create a symlink to the `aap-common` directory (`~/<path_to_your_repo>/aap-common`)
 
-The _AAP on Azure_ doc uses new directories for assemblies and modules. Add a symbolic link in the new assemblies directory to point to the modules directory.
+If your new doc uses new directories for assemblies and modules, you must add a symbolic link in the new assemblies directory to point to the modules directory.
 
 - [ ] In `/assemblies/aap-on-azure`, create a symlink to the `modules` directory (`/modules/aap-on-azure`)
 
 Add content:
 
-- [ ] Add new Ansible on Azure aliases to `/attributes/attributes.adoc`
+- [ ] Add new  aliases to `/attributes/attributes.adoc` if required.
 - [ ] Create `titles/aap-on-azure/master.adoc`
 - [ ] Create `titles/aap-on-azure/docinfo.xml`
 - [ ] Create an assembly and a couple of modules. You can use https://github.com/redhat-documentation/newdoc[newdoc] to generate pre-populated module and assembly files formatted with AsciiDoc. Use the `include` statement to include them in the guide.
@@ -37,6 +40,7 @@ $ ln -s ../../attributes ./attributes
 $ ln -s ../../images ./images
 $ ln -s ../../../aap-common ./aap-common
 
+# The AAP on Azure doc uses new assemblies and modules directories, so you need to add a symlink.
 # Navigate to assemblies/aap-on-azure. Create a symlink to the modules directory for AAP on Azure:
 $ ln -s ../../modules/aap-on-azure ./aap-on-azure
 
