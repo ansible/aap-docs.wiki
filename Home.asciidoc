@@ -21,7 +21,7 @@ See https://github.com/ansible/aap-docs/wiki/Contributing-to-this-repository[Con
 * https://gitlab.cee.redhat.com/red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation[Gitlab repo for Red Hat Ansible Automation Platform documentation]
 
 * https://docs.ansible.com/ansible/latest/index.html[Ansible community documentation] on https://docs.ansible.com/ansible_community.html[docs.ansible.com]
-* https://github.com/ansible/ansible[Ansible community documentation repository] on GitHub
+* https://github.com/ansible/ansible-documentation[Ansible community documentation repository] on GitHub
 * https://docs.ansible.com/automation.html[Controller documentation splash page] on docs.ansible.com
 * https://github.com/ansible/product-docs[Controller documentation repository] on GitHub
 
