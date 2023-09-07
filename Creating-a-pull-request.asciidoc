@@ -50,3 +50,8 @@ Alternatively, you can create a pull request from the link:https://github.com/an
 
 After you submit a pull request, it will be reviewed by members of this project.
 
+### After your pull request has been merged:
+
+* Delete the branch on your fork that you used for the pull request.
+* On your local copy of the repo, delete the branch that you used for the pull request. Do not re-use existing topic branches for new pull requests.
+
