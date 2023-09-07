@@ -2,6 +2,8 @@
 
 A pull request proposes that the changes you made to a branch in your fork be merged into a branch in the upstream repository.
 
+Always use a fresh branch when you are planning to create a new pull request. Do not re-use a branch that was used for a previous pull request.
+
 Typically, when you push a local branch to your fork, the `push` command output displays the URL to open a pull request for that branch. 
 
 Alternatively, you can create a pull request from the link:https://github.com/ansible/aap-docs/pulls[Pull requests] tab of the GitHub UI. This article describes how to create a pull request using the GitHub UI.
