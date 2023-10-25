@@ -62,12 +62,12 @@ This example adds the `_ariordan-redhat_` fork as a remote called `_ariordan_` i
 #### Commands to add remotes for the AAP docs team
 
   git remote add ariordan git@github.com:ariordan-redhat/aap-docs.git
-  git remote add don git@github.com:oraNod/aap-docs.git
   git remote add donna git@github.com:dcdacosta/aap-docs.git
   git remote add ian git@github.com:ianf77/aap-docs.git
   git remote add jameria git@github.com:jself-sudoku/aap-docs.git
   git remote add lydie git@github.com:lmalivert/aap-docs.git
   git remote add robert git@github.com:rogrange/aap-docs.git
+  git remote add sayee git@github.com:sayjadha/aap-docs.git
   git remote add ed git@github.com:EMcWhinn/aap-docs.git
   git remote add lizzi git@github.com:emurtoug/aap-docs.git
   git remote add hala git@github.com:hherbly/aap-docs.git
