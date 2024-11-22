@@ -18,9 +18,9 @@ Run the following command to fetch a copy of the PR from the upstream repo into 
 
   git fetch upstream pull/<PR-number>/head:<new-local-branch-name>
 
-The following example fetches a copy of PR # 219 into a new branch called `local-copy-pr-219`:
+The following example fetches a copy of PR # 219 into a new branch called `pr-219`:
 
-  git fetch upstream pull/219/head:local-copy-pr-219
+  git fetch upstream pull/219/head:pr-219
 
 #### Create a shortcut for the command to fetch a PR
 
@@ -41,6 +41,16 @@ The following example fetches PR #219 and creates a branch called `pr-219`. Note
 
  $ gh-co 219
 
+Output for a successful command:
+
+  $ aa-co 219
+  remote: Enumerating objects: 19, done.
+  remote: Counting objects: 100% (19/19), done.
+  remote: Compressing objects: 100% (10/10), done.
+  remote: Total 19 (delta 9), reused 18 (delta 9), pack-reused 0 (from 0)
+  Unpacking objects: 100% (19/19), 31.05 KiB | 1.29 MiB/s, done.
+  From github.com:ansible/aap-docs
+   * [new ref]             refs/pull/219/head -> pr-219
 
 ## Create a branch that tracks the PR author's fork
 
