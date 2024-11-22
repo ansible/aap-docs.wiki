@@ -43,7 +43,7 @@ The following example fetches PR #219 and creates a branch called `pr-219`. Note
 
 Output for a successful command:
 
-  $ aa-co 219
+  $ gh-co 219
   remote: Enumerating objects: 19, done.
   remote: Counting objects: 100% (19/19), done.
   remote: Compressing objects: 100% (10/10), done.
