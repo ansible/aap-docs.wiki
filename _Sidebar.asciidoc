@@ -20,8 +20,6 @@
 * https://github.com/ansible/aap-docs/wiki/Review-pull-requests[Reviewing pull requests]
 * https://github.com/ansible/aap-docs/wiki/Fetching-a-pull-request-to-your-local-repo[Fetching a pull request to your local repo]
 
-* https://github.com/ansible/aap-docs/wiki/Accessing-Controller-and-Private-Automation-Hub-instances[Accessing Controller and Private Automation Hub instances]
-
 === Git resources
 * https://github.com/ansible/aap-docs/wiki/Aliases-and-shortcuts[Aliases and shortcuts]
 * https://github.com/ansible/aap-docs/wiki/git-rebase[git rebase]
