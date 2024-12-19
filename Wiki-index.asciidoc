@@ -3,7 +3,6 @@
 * https://github.com/ansible/aap-docs/wiki/Building-documents[Building documents]
 * https://github.com/ansible/aap-docs/wiki/Contributing-to-this-repository[Contributing to this repository]
 * https://github.com/ansible/aap-docs/wiki/Create-and-edit-content[Create and edit content]
-* https://github.com/ansible/aap-docs/wiki/Adding-a-docs-build-preview-to-Fileshare[Adding a docs build preview to Fileshare]
 * https://github.com/ansible/aap-docs/wiki/Creating-a-pull-request[Creating a pull request]
 * https://github.com/ansible/aap-docs/wiki/Documentation-style[Documentation style]
 * https://github.com/ansible/aap-docs/wiki/Fetching-a-pull-request-to-your-local-repo[Fetching a pull request to your local repo]
