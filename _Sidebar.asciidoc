@@ -15,7 +15,6 @@
 * https://github.com/ansible/aap-docs/wiki/Squash-multiple-commits-into-one-new-commit[Squashing commits]
 * https://github.com/ansible/aap-docs/wiki/Creating-a-pull-request[Creating a pull request]
 * https://github.com/ansible/aap-docs/wiki/Backporting-commits-to-a-release-branch[Backporting commits to a release branch]
-* https://github.com/ansible/aap-docs/wiki/Building-documents[Building documents]
 * Forking workflow
 * https://github.com/ansible/aap-docs/wiki/Review-pull-requests[Reviewing pull requests]
 * https://github.com/ansible/aap-docs/wiki/Fetching-a-pull-request-to-your-local-repo[Fetching a pull request to your local repo]
